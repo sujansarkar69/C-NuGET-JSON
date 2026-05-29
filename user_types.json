@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "Alice Admin",
+    "Age": 40,
+    "City": "Kaunas",
+    "UserType": "Admin",
+    "Permissions": "Full Access"
+  },
+  {
+    "Name": "Bob User",
+    "Age": 22,
+    "City": "Vilnius",
+    "UserType": "Regular User",
+    "MembershipLevel": "Basic"
+  },
+  {
+    "Name": "Charlie Moderator",
+    "Age": 28,
+    "City": "Riga",
+    "UserType": "Moderator",
+    "ModerationArea": "Comments"
+  }
+]
